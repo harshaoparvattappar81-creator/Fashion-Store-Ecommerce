@@ -1,0 +1,619 @@
+/* =========================================================
+   CART PAGE
+   ========================================================= */
+
+.cart-page {
+    min-height: 70vh;
+
+    padding: 70px 8%;
+
+    background: #fafafa;
+}
+
+
+/* =========================================================
+   CART CONTAINER
+   ========================================================= */
+
+.cart-container {
+    max-width: 1250px;
+
+    margin: 0 auto;
+}
+
+
+/* =========================================================
+   CART HEADING
+   ========================================================= */
+
+.cart-heading {
+    margin-bottom: 35px;
+}
+
+
+.cart-heading p {
+    color: #6677df;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+}
+
+
+.cart-heading h1 {
+    margin-top: 8px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 42px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   CART LAYOUT
+   ========================================================= */
+
+.cart-layout {
+    display: grid;
+
+    grid-template-columns: 1fr 350px;
+
+    gap: 30px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   CART ITEMS
+   ========================================================= */
+
+.cart-items {
+    padding: 25px;
+
+    background: #ffffff;
+}
+
+
+/* =========================================================
+   CART ITEM
+   ========================================================= */
+
+.cart-item {
+    display: grid;
+
+    grid-template-columns:
+        150px
+        minmax(0, 1fr)
+        120px;
+
+    gap: 22px;
+
+    padding-bottom: 28px;
+
+    margin-bottom: 28px;
+
+    border-bottom: 1px solid #eeeeee;
+}
+
+
+/* =========================================================
+   CART ITEM IMAGE CONTAINER
+   ========================================================= */
+
+.cart-item-image {
+    width: 150px;
+
+    height: 180px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CART PRODUCT IMAGE
+   ========================================================= */
+
+/*
+   IMPORTANT:
+   Use contain instead of cover.
+
+   This ensures the complete product image
+   is visible and never cropped.
+*/
+
+.cart-item-image img {
+    display: block;
+
+    width: 100% !important;
+
+    height: 100% !important;
+
+    max-width: 100% !important;
+
+    max-height: 100% !important;
+
+    object-fit: contain !important;
+
+    object-position: center center !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   CART IMAGE PLACEHOLDER
+   ========================================================= */
+
+.cart-placeholder {
+    width: 100%;
+
+    height: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #777777;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 12px;
+
+    letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   ITEM CATEGORY
+   ========================================================= */
+
+.item-category {
+    margin-bottom: 5px;
+
+    color: #6677df;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================================
+   ITEM NAME
+   ========================================================= */
+
+.cart-item-details h2 {
+    margin-bottom: 10px;
+
+    font-size: 19px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   CART SIZE
+   ========================================================= */
+
+.cart-size {
+    margin-bottom: 6px;
+
+    color: #777777;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   CART PRICE
+   ========================================================= */
+
+.cart-price {
+    margin-bottom: 7px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   CART STOCK
+   ========================================================= */
+
+.cart-stock {
+    margin-bottom: 12px;
+
+    color: #6677df;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   QUANTITY FORM
+   ========================================================= */
+
+.cart-quantity-form {
+    display: flex;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-bottom: 9px;
+}
+
+
+.cart-quantity-form label {
+    color: #777777;
+
+    font-size: 11px;
+}
+
+
+.cart-quantity-form input {
+    width: 62px;
+
+    height: 34px;
+
+    padding: 0 8px;
+
+    border: 1px solid #dddddd;
+
+    outline: none;
+
+    box-sizing: border-box;
+}
+
+
+.cart-quantity-form input:focus {
+    border-color: #6677df;
+}
+
+
+.cart-quantity-form button {
+    height: 34px;
+
+    padding: 0 13px;
+
+    border: none;
+
+    background: #6677df;
+
+    color: #ffffff;
+
+    font-size: 10px;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   REMOVE BUTTON
+   ========================================================= */
+
+.remove-cart-button {
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #999999;
+
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+
+.remove-cart-button:hover {
+    color: #6677df;
+}
+
+
+/* =========================================================
+   ITEM SUBTOTAL
+   ========================================================= */
+
+.cart-item-subtotal {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 5px;
+}
+
+
+.cart-item-subtotal span {
+    color: #888888;
+
+    font-size: 11px;
+}
+
+
+.cart-item-subtotal strong {
+    font-size: 15px;
+}
+
+
+/* =========================================================
+   CART ACTIONS
+   ========================================================= */
+
+.cart-actions {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 15px;
+}
+
+
+.cart-actions > a {
+    color: #6677df;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   CLEAR CART BUTTON
+   ========================================================= */
+
+.clear-cart-button {
+    padding: 10px 18px;
+
+    border: none;
+
+    background: #eeeeee;
+
+    color: #333333;
+
+    font-size: 11px;
+
+    cursor: pointer;
+}
+
+
+.clear-cart-button:hover {
+    background: #dddddd;
+}
+
+
+/* =========================================================
+   CART SUMMARY
+   ========================================================= */
+
+.cart-summary {
+    padding: 28px;
+
+    background: #ffffff;
+}
+
+
+.cart-summary h2 {
+    margin-bottom: 22px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 25px;
+
+    font-weight: 500;
+}
+
+
+/* =========================================================
+   SUMMARY ROWS
+   ========================================================= */
+
+.summary-row,
+.summary-total {
+    display: flex;
+
+    justify-content: space-between;
+
+    padding: 14px 0;
+
+    border-bottom: 1px solid #eeeeee;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   SUMMARY TOTAL
+   ========================================================= */
+
+.summary-total {
+    margin-top: 5px;
+
+    padding-top: 20px;
+
+    border-bottom: none;
+
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   CHECKOUT BUTTON
+   ========================================================= */
+
+.checkout-button {
+    width: 100%;
+
+    height: 46px;
+
+    margin-top: 10px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #6677df;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    border: none;
+
+    cursor: pointer;
+}
+
+
+.checkout-button:hover {
+    opacity: 0.85;
+}
+
+
+/* =========================================================
+   EMPTY CART
+   ========================================================= */
+
+.empty-cart {
+    padding: 100px 20px;
+
+    background: #ffffff;
+
+    text-align: center;
+}
+
+
+.empty-cart h2 {
+    margin-bottom: 10px;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 32px;
+
+    font-weight: 500;
+}
+
+
+.empty-cart p {
+    margin-bottom: 18px;
+
+    color: #777777;
+
+    font-size: 14px;
+}
+
+
+.empty-cart a {
+    color: #6677df;
+
+    font-size: 13px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .cart-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 650px) {
+
+    .cart-item {
+        grid-template-columns: 120px 1fr;
+    }
+
+
+    .cart-item-image {
+        width: 120px;
+
+        height: 160px;
+    }
+
+
+    .cart-item-subtotal {
+        grid-column: 2;
+
+        align-items: flex-start;
+    }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 450px) {
+
+    .cart-item {
+        grid-template-columns: 1fr;
+    }
+
+
+    .cart-item-image {
+        width: 100%;
+
+        height: 320px;
+    }
+
+
+    .cart-item-subtotal {
+        grid-column: 1;
+
+        align-items: flex-start;
+    }
+
+
+    .cart-actions {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+}
